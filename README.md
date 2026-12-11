@@ -1,3 +1,16 @@
+# ASP.NET Core and Vue portfolio
+
+Follow the Vue frontend, .NET backend, and Compose setup.
+
+This repository is a fork of [SaraRasoulian/DotNet-WebAPI-Vue-Portfolio](https://github.com/SaraRasoulian/DotNet-WebAPI-Vue-Portfolio). The upstream documentation follows.
+
+## Start here
+
+- [client/package.json](client/package.json)
+- [server/Portfolio.sln](server/Portfolio.sln)
+- [docker-compose.yml](docker-compose.yml)
+
+
 <h2> Personal Portfolio Website ⚡</h2>
 
 A portfolio website with admin panel. The backend is built with **ASP.NET Core Web API**, the frontend with **Vue JS**, and the database with **PostgreSQL**.
@@ -93,3 +106,6 @@ To download the project's database design file [click here](https://github.com/S
 <h2>Contributions 🤝</h2>
 <p>Contributions are appreciated. If you identify areas for improvement, please feel free to create an issue or submit a pull request. For any questions or suggestions, please create an issue.</p>
 
+## License
+
+See the [repository license](LICENSE).
